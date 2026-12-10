@@ -11,8 +11,8 @@
 }:
 
 let
-  goVersion = "1.27.4";
-  goSrcHash = "sha256-c8+4VxrsDAEXdofbhxY9Rqog6XeWcncokaoXZU2aYJk=";
+  goVersion = "1.27.5";
+  goSrcHash = "sha256-cri6xmlmaxpycG8HA7q/iTbzFhg6/UzcR5rbKlmzR3k=";
 
   # Keep patch updates independent of the consumer's Nixpkgs revision.
   pinnedGo = go_1_27.overrideAttrs (_: {
@@ -26,16 +26,16 @@ let
 in
 buildGoModule (finalAttrs: {
   pname = "entire";
-  version = "0.13.6";
+  version = "0.13.7";
 
   src = fetchFromGitHub {
     owner = "entireio";
     repo = "cli";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-YISMBcYgKR1AKDUbvSgDPlUz6yJYnSoApS16NdI9PrQ=";
+    hash = "sha256-EkhD+vXPY2zzaBk6DMuhOrT9xSL41egYYHD0XRMMop4=";
   };
 
-  vendorHash = "sha256-cN2Qr6SMR6eUlF108QKQyf7KMMRcxDJSFwATSj9iMUo=";
+  vendorHash = "sha256-3ZK6+QVRwDMqW+0a9YFsxbNDYay3zRJ7o7hXE9MjYgs=";
 
   subPackages = [ "cmd/entire" ];
 
