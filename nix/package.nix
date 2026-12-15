@@ -26,13 +26,13 @@ let
 in
 buildGoModule (finalAttrs: {
   pname = "entire";
-  version = "0.14.0";
+  version = "0.14.1";
 
   src = fetchFromGitHub {
     owner = "entireio";
     repo = "cli";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-v+I/KTeqgaFapTgxIqmJesi3iNlgMT/XHOAoaHFUKjs=";
+    hash = "sha256-M8Iuw9CN1zIn6he5A7ES53i0rjdXfJys7QQvWg9QidY=";
   };
 
   vendorHash = "sha256-3ZK6+QVRwDMqW+0a9YFsxbNDYay3zRJ7o7hXE9MjYgs=";
